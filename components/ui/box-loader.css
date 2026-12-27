@@ -1,0 +1,16 @@
+.box-loader { --box-size: 15px; display: grid; place-items: center; width: calc(var(--box-size) * 4); height: calc(var(--box-size) * 3); }
+.box-loader .boxes { width: calc(var(--box-size) * 3); height: calc(var(--box-size) * 2); position: relative; transform: rotateX(60deg) rotateZ(45deg); transform-style: preserve-3d; }
+.box-loader .box { width: var(--box-size); height: var(--box-size); position: absolute; transform-style: preserve-3d; animation: 950ms ease-in-out infinite; animation-play-state: var(--ambient-motion); }
+.box-loader .box-1 { transform: translate(100%, 0); animation-name: box1; }
+.box-loader .box-2 { transform: translate(0, 100%); animation-name: box2; }
+.box-loader .box-3 { transform: translate(100%, 100%); animation-name: box3; }
+.box-loader .box-4 { transform: translate(200%, 0); animation-name: box4; }
+.box-loader .face { position: absolute; inset: 0; }
+.box-loader .face-front { background: var(--brand); transform: rotateX(-90deg) translateZ(calc(var(--box-size) / 2)); }
+.box-loader .face-right { background: var(--brand-deep); transform: rotateY(90deg) translateZ(calc(var(--box-size) / 2)); }
+.box-loader .face-top { background: var(--brand-light); transform: translateZ(calc(var(--box-size) / 2)); }
+.box-loader .face-back { background: var(--brand-wash); transform: translateZ(calc(var(--box-size) / -2)); }
+@keyframes box1 { 0%, 50% { transform: translate(100%, 0); } 100% { transform: translate(200%, 0); } }
+@keyframes box2 { 0% { transform: translate(0, 100%); } 50% { transform: translate(0, 0); } 100% { transform: translate(100%, 0); } }
+@keyframes box3 { 0%, 50% { transform: translate(100%, 100%); } 100% { transform: translate(0, 100%); } }
+@keyframes box4 { 0% { transform: translate(200%, 0); } 50% { transform: translate(200%, 100%); } 100% { transform: translate(100%, 100%); } }

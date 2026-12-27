@@ -1,0 +1,32 @@
+.glyph-mound-input { min-width: 0; }
+.glyph-mound-panel {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: start;
+  min-height: 87px;
+  overflow: hidden;
+  padding: 11px 13px;
+  margin-top: 5px;
+  border-radius: 9px;
+  border: 1px solid var(--input);
+  background: var(--brand-wash);
+  color: var(--foreground);
+}
+.glyph-mound-canvas { position: absolute; z-index: -1; inset: auto 0 0; width: 100%; height: 75px; opacity: .45; }
+.glyph-mound-copy { min-width: 0; }
+.glyph-mound-status { display: flex; gap: 7px; align-items: center; color: var(--brand-text); font: 500 11px var(--font-mono); }
+.glyph-mound-status > span { width: 6px; height: 6px; border-radius: 50%; background: var(--brand-text); }
+.glyph-mound-interim { margin-top: 5px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; animation: glyph-word-in var(--transition-quick) ease-out; }
+.glyph-mound-feedback { margin: 3px 0 0 5px; color: var(--muted-foreground); font-size: 12px; }
+.glyph-mound-feedback[role="alert"] { color: var(--destructive); }
+.voice-input-button { min-height: 34px; padding-inline: 9px; gap: 5px; border-radius: 8px; color: var(--brand-text); }
+.voice-input-button[aria-pressed="true"] { background: var(--accent); border-color: var(--ring); }
+@keyframes glyph-word-in { from { opacity: .6; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 400px) {
+  .voice-input-button { width: 34px; padding-inline: 0; }
+  .voice-input-button > span { display: none; }
+}
+@media (pointer: coarse) {
+  .button.voice-input-button { min-height: 44px; min-width: 44px; }
+}

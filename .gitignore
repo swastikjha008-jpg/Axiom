@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+.verification/
+.next/
+out/
+*.tsbuildinfo
+*.log
+.vercel/
+.env*
+!.env.example
+axiom-integrated*.zip
