@@ -427,6 +427,8 @@ AXIOM_BACKEND_API_KEY=
 
 > Keep API keys server-side. Never commit your environment files or expose provider credentials to the browser. Live providers may incur usage costs.
 
+On Vercel, visitors can start research without an account. New sessions appear in the browser that created them. The library holds up to 24 sessions, and browser access to each session lasts for 90 days. The same access rules apply when the frontend uses a shared backend API key.
+
 ---
 
 ## API Reference
